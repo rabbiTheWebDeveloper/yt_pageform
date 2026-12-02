@@ -54,7 +54,7 @@
     "next": "13.5.1",
     "next-themes": "^0.2.1",
     "nextjs-toploader": "^1.4.2",
-    "postcss": "8.4.29",
+    "postcss": "8.5.23",
     "prettier": "^3.0.3",
     "react": "18.2.0",
     "react-confetti": "^6.1.0",
